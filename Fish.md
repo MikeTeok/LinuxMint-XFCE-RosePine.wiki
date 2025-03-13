@@ -12,3 +12,6 @@ https://github.com/rose-pine/fish
 
 add the line into .config/fish/config.fish  
 `fish_config theme choose "Rosé Pine Moon"`
+
+### Disable welcome message  
+`set fish_greeting`
