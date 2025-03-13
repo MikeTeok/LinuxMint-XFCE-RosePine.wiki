@@ -4,7 +4,7 @@
 ## Install theme  
 Copy desired theme into _~/.config/oh-my-posh/_  
 
-Add following line into _.config/fish/config.fish _ 
+Add following line into _.config/fish/config.fish_  
 `oh-my-posh init fish --config ~/.config/oh-my-posh/easy-term.omp.json | source`  
 
 Find symbol to use in https://www.nerdfonts.com/
