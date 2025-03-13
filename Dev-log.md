@@ -1,5 +1,18 @@
 # 13 March 2025
 
+Today I did:
+1. neofetch theme
+2. fish
+3. oh-my-posh
+
+Nerd font is required for neofetch and oh-my-posh, because nerd font has symbols.
+https://www.nerdfonts.com/
+
+I failed to open xfce terminal with GTK inspector. Tried to use xterm to open but something is wrong, it prompts GTK WARNING and did not show elements in the inspector.
+So I hide the menubar instead. To access the menubar, press F10. 
+
+# 12 March 2025
+
 This is third or fourth day of my ricing journey and I have decided to record it down.
 
 Below are the things and findings I have done so far.
