@@ -8,7 +8,7 @@ Today I did:
 Nerd font is required for neofetch and oh-my-posh, because nerd font has symbols.
 https://www.nerdfonts.com/
 
-I failed to open xfce terminal with GTK inspector. Tried to use xterm to open but something is wrong, it prompts GTK WARNING and did not show elements in the inspector.
+I failed to open xfce terminal with GTK inspector. Tried to use xterm to open but something is wrong, it prompts GTK WARNING and did not show elements in the inspector.  
 So I hide the menubar instead. To access the menubar, press F10. 
 
 # 12 March 2025
