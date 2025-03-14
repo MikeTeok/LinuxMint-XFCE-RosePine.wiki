@@ -8,6 +8,7 @@ Then I did:
 1. Gedit  
 2. Firefox rosepine theme, extension  
 3. lightdm customization  
+4. tiling shortcut
 
 I also tested xfce screenshooter which is a nice tool.   
 However picom will blur whole screen when I tried to capture screen. It's because the tool will generate a whole screen overlay, I have to disable blur for xfce4-screenshooter. 
