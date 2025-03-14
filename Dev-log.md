@@ -1,3 +1,17 @@
+# 14 March 2025
+
+Today I found out the brave browser crash instantly, even reinstalled it.  
+Then I also found out the latest Firefox already has vertical tab, I could not found the setting before this because its hidden deeply.  
+`Setting -> Show sidebar -> customize side bar -> Vertical tab`
+
+Then I did:  
+1. Gedit  
+2. Firefox rosepine theme, extension  
+3. lightdm customization  
+
+I also tested xfce screenshooter which is a nice tool.   
+However picom will blur whole screen when I tried to capture screen. It's because the tool will generate a whole screen overlay, I have to disable blur for xfce4-screenshooter. 
+
 # 13 March 2025
 
 Today I did:
