@@ -3,6 +3,8 @@
 Today I started to touch eww widget, understanding yuck syntax and make workspace and volume works again.
 https://github.com/elkowar/eww
 
+Music requires to install playerctl
+
 Then I redesign Linux mint logo in neofetch.  
 I first found out there is [redeisgned linuxmint logo](https://forums.linuxmint.com/viewtopic.php?t=358658), then I downloaded, converted to PNG, and use image to ascii art generator to generate it. 
 
