@@ -1,3 +1,13 @@
+# 15 March 2025
+
+Today I started to touch eww widget, understanding yuck syntax and make workspace and volume works again.
+https://github.com/elkowar/eww
+
+Then I redesign Linux mint logo in neofetch.  
+I first found out there is [redeisgned linuxmint logo](https://forums.linuxmint.com/viewtopic.php?t=358658), then I downloaded, converted to PNG, and use image to ascii art generator to generate it. 
+
+Also tried to install input method for Chinese but it screw up my nerd font, I quickly use timeshift to restore. Cause I dont know how to uninstall it.  
+
 # 14 March 2025
 
 Today I found out the brave browser crash instantly, even reinstalled it.  
