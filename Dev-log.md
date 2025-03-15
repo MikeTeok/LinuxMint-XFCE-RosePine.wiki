@@ -8,6 +8,8 @@ I first found out there is [redeisgned linuxmint logo](https://forums.linuxmint.
 
 Also tried to install input method for Chinese but it screw up my nerd font, I quickly use timeshift to restore. Cause I dont know how to uninstall it.  
 
+Tweaking more Gedit GTK CSS for selected highlight, and tweaking gedit dracula colorscheme into rosepine moon colorscheme. Not perfect as I dont know how to match the color to look good, but it is fine. 
+
 # 14 March 2025
 
 Today I found out the brave browser crash instantly, even reinstalled it.  
