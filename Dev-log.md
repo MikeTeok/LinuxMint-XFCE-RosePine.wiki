@@ -14,6 +14,8 @@ Tweaking more Gedit GTK CSS for selected highlight, and tweaking gedit dracula c
 
 OMG! I just hit into xfdesktop segmentation fault. Googling didnt help, chatgpt helped me realized its actually saved session fked up my xfdesktop. delete it from session and startup fixed it.   
 
+Also small tips: idling will have display manager open constantly, just choose None for "when new display is connected".
+
 # 14 March 2025
 
 Today I found out the brave browser crash instantly, even reinstalled it.  
