@@ -1,6 +1,7 @@
 # 15 March 2025
 
 Today I started to touch eww widget, understanding yuck syntax and make workspace and volume works again.
+I also makes the volume bar reveal and hide when hover.
 https://github.com/elkowar/eww
 
 Music requires to install playerctl
