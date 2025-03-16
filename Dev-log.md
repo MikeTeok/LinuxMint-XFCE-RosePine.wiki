@@ -5,6 +5,8 @@ I tried to install ibus or fcitx, fcitx fucked up my nerd font and display my gl
 I went to develop eww bar, I implemented power button with logout and reboot reveal options.   
 I implemented time with calendar. I implemented wifi with nmtui, but not complete yet. nmtui uses bright background and no way to change that unless change colorscheme, I want to use my Rosepine color scheme.   
 
+I work on music component on eww bar, installed zscroll for scroll text. Considering implement music control on it too. 
+
 # 15 March 2025
 
 Today I started to touch eww widget, understanding yuck syntax and make workspace and volume works again.
