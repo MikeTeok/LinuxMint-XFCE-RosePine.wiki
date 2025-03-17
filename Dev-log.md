@@ -1,3 +1,13 @@
+# 17 March 2025
+
+Today spent so much time on Music control on eww bar. 
+Because I try to achieve:
+1. When music playing, show info
+2. When music paused, hide info but keep control up
+3. when music stopped, hide both info and control
+
+I need to edit zscroll script for achieving this. So another thing to save in this repo (zscroll). 
+
 # 16 March 2025
 
 I tried to install ibus or fcitx, fcitx fucked up my nerd font and display my glyph with chinese character, ibus just failed to work. I will spend more time in future. I also accidentally change to XIM and causes render glitch in gedit, spent an hour with chatgpt to fully root cause it. Timeshift doesnt help. 
