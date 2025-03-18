@@ -4,11 +4,13 @@ Installed Plank. Realized some problems:
 1. sometimes it wont show unpinned items, need to logout and login
 2. the auto startup sometimes open Plank late  
 
+Tried to recreate Plank with xfce-Panel but failed, xfce panel cant really differentiate between launcher and windows, pinned program = launch and opened = windows, you cant mix it like Plank.
+
 Today I am searching for whisker-menu replacement because I dont use xfce4-panel, therefore I cant use whisker-menu.
 I tried jgmenu, also research on rofi, found out rofi cant be customized into something close to whisker-menu, and jgmenu way too complicated to customize. I tried to use jgmenu but the icon it uses doesnt match the icon theme I use, where whisker-menu matches.  
 
 So in the end I decided to use whisker-menu. How?  
-1. make xfce4-panel totally transparent  
+1. make xfce4-panel totally transparent. also right click whisker preference and make background transparent  
 2. download xdotool for mouse positioning  
 3. use the command below to launch whiskermenu whenever I press Super key  
 `xdotool getmouselocation | awk -F '[: ]+' '{print $2, $4}' | xargs -I {} sh -c 'xdotool mousemove 740 520 ; xfce4-popup-whiskermenu -p ; xdotool mousemove {}'`  
