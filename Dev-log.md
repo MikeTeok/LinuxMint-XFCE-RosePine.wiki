@@ -1,3 +1,26 @@
+# 18 March 2025
+
+Installed Plank. Realized some problems:  
+1. sometimes it wont show unpinned items, need to logout and login
+2. the auto startup sometimes open Plank late  
+
+Today I am searching for whisker-menu replacement because I dont use xfce4-panel, therefore I cant use whisker-menu.
+I tried jgmenu, also research on rofi, found out rofi cant be customized into something close to whisker-menu, and jgmenu way too complicated to customize. I tried to use jgmenu but the icon it uses doesnt match the icon theme I use, where whisker-menu matches.  
+
+So in the end I decided to use whisker-menu. How?  
+1. make xfce4-panel totally transparent  
+2. download xdotool for mouse positioning  
+3. use the command below to launch whiskermenu whenever I press Super key  
+`xdotool getmouselocation | awk -F '[: ]+' '{print $2, $4}' | xargs -I {} sh -c 'xdotool mousemove 740 520 ; xfce4-popup-whiskermenu -p ; xdotool mousemove {}'`  
+
+The command above does:  
+1. save current cursor position  
+2. move cursor to desired position  
+3. open whisker-menu at cursor position  
+4. restore cursor position  
+
+IKR, stupid whisker-menu doesnt have the capability to open it with coordinates.
+
 # 17 March 2025
 
 Today spent so much time on Music control on eww bar. 
