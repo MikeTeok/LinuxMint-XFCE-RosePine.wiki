@@ -2,9 +2,9 @@
 https://elkowar.github.io/eww/
 
 ### Install rustup  
-curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+`curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
 
-Extra package needed (not recorded until build failed)  
+### Extra package needed (not recorded until build failed)  
 `sudo apt install -y libglib-2.0-0`  
 `sudo apt install -y libgobject-2.0-0`  
 `sudo apt install pkg-config`  
