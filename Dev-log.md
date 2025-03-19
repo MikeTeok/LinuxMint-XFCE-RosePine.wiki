@@ -1,7 +1,7 @@
 # 19 March 2025
 
 Trying to solve Plank issue (refer to yesterday log). With Chatgpt help, I able to find out its related to BAMF launching failure. 
-Plank rely on BAMF to launch properly. When I logout and login, BAMF detects it getting started too frequent too fast and causing it failed to run. By adding delay to bamfdaemon.service, this solves the issue. 
+Plank rely on BAMF to launch properly. When I logout and login, BAMF detects it getting started too frequent too fast and causing it failed to run. By adding delay to bamfdaemon.service, this solves the issue.  
 `ExecStartPre=/bin/sleep 2`
 
 # 18 March 2025
