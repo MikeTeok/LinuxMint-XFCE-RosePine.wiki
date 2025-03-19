@@ -2,7 +2,15 @@
 
 Trying to solve Plank issue (refer to yesterday log). With Chatgpt help, I able to find out its related to BAMF launching failure. 
 Plank rely on BAMF to launch properly. When I logout and login, BAMF detects it getting started too frequent too fast and causing it failed to run. By adding delay to bamfdaemon.service, this solves the issue.  
-`ExecStartPre=/bin/sleep 2`
+`ExecStartPre=/bin/sleep 2`  
+
+I tried to do eww bar separation, but reveal component make it difficult.   
+When item gets reveal, the bar will get expended, but when its hidden again, the bar wont shrink.  
+This looks like a known issue and unresolve-able, I have no choice but keep them a single bar =').  
+
+Started to make wifi menu, not sure why when I tried to resize the image, the image disappeared.  
+I had to resize image by resizing the actual image, this will limit the image size across different resolution of screen.  
+Currently I only have one screen, so forget about that first.  
 
 # 18 March 2025
 
