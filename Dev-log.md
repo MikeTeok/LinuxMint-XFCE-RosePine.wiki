@@ -1,3 +1,12 @@
+# 20 March 2025
+
+Try to make wifi menu but got distracted and make volume popup.  
+Not getting alot of progress because the popup is not perfect.  
+Normally one would expect the popup shown if volume changes.  
+To implement this, I need to run extra bash script on background beside eww.
+I could not see anyway to implement a part of eww. 
+I am thinking to make it vertical tmr.
+
 # 19 March 2025
 
 Trying to solve Plank issue (refer to yesterday log). With Chatgpt help, I able to find out its related to BAMF launching failure. 
