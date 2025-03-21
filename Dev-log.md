@@ -4,7 +4,9 @@ I made the volume popup vertical, please look at the Readme for picture.
 I have keybind to my volume knob to control the volume with amixer command. But I realized when I spam the key, left and right volume will be out of sync. To solve this, I just switch amixer to pactl command.  
 Also improve volume popup bash script.  
 
-I installed fcitx5 and it works really well, I dont even need to install chinese font.
+I installed fcitx5 and it works really well, I dont even need to install chinese font.  
+
+I continue to work enable wifi menu, I just dont the wifi button. Observed an interesting behavior, the button can shrink when text is shorter. but the background cant do that, people were saying its gtk limitation...
 
 # 20 March 2025
 
