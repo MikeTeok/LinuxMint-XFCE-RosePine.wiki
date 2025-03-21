@@ -1,3 +1,10 @@
+# 21 March 2025
+
+I made the volume popup vertical, please look at the Readme for picture. 
+I have keybind to my volume knob to control the volume with amixer command. But I realized when I spam the key, left and right volume will be out of sync. To solve this, I just switch amixer to pactl command. 
+
+
+
 # 20 March 2025
 
 Try to make wifi menu but got distracted and make volume popup.  
