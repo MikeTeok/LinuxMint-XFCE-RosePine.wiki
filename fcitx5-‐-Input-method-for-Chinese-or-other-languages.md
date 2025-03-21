@@ -10,3 +10,5 @@
 `export DefaultIMModule=fcitx5`  
 
 3. Configure fcitx5, can find the tool from application menu. 
+
+4. Add fcitx5 to startup app
