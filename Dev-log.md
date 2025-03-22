@@ -1,3 +1,9 @@
+# 22 March 2025
+
+I develop more for WiFi menu. Now it can list down WiFi and refresh button to rescan. Now I have a problem with revealer reveal connect button when I select WiFi. When I select a WiFi, other WiFi not being selected also expand their button even tho it’s not revealing their connect button, why? 
+
+Also input widget can’t really received input, or being focused, why?
+
 # 21 March 2025
 
 I made the volume popup vertical, please look at the Readme for picture. 
