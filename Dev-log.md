@@ -8,7 +8,12 @@ Further added function into wifi menu like
 1. connect wifi
 2. disconnect wifi
 3. refresh animation
-4. CSS enhance
+4. CSS enhance  
+
+I done eww bar separation, but the sidestuff kinda junky.  
+I had the problem when thing unhide and the bar expanded, it won't shrink back if it hid back. This is because the GTK limitation and I had to workaround it by hiding the other icon when I reveal one of them.  
+  
+Music bar also separated out and monitor with a bash script that start at login, just like volume popup. 
 
 # 22 March 2025
 
