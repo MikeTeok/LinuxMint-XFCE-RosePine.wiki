@@ -1,3 +1,15 @@
+# 23 March 2025
+
+Solved the issues yesterday mentioned:  
+* Input can't be focused because it was located inside button widget, therefore the interaction being block by button  
+* all buttons expanded when one button is clicked because :space-evenly is true.  
+
+Further added function into wifi menu like
+1. connect wifi
+2. disconnect wifi
+3. refresh animation
+4. CSS enhance
+
 # 22 March 2025
 
 I develop more for WiFi menu. Now it can list down WiFi and refresh button to rescan. Now I have a problem with revealer reveal connect button when I select WiFi. When I select a WiFi, other WiFi not being selected also expand their button even tho it’s not revealing their connect button, why? 
