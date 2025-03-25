@@ -2,7 +2,7 @@
 
 Started playing with FirefoxCSS. Change the transparency of the navbar and side panel.  
 Dont know how to combine windows top bar with nav bar. I think its impossible unless remove the window bar and create one myself.   
-Not the top priority, will be consider to do that in future.  
+Not the top priority, will consider to do that in future.  
 
 FirefoxCSS [tutorial](https://youtu.be/bw_M7q3Mtag?si=wyyPMMuvMbyMlguX):  
 -> userChrome.css - To modify the browser   
