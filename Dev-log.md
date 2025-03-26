@@ -1,3 +1,9 @@
+# 26 March 2025
+
+Finally manage to get background of content transparent!  
+So I work on transparent on Youtube page, will check for more detail about what else need to edit in Youtube.  
+If there's nothing will proceed to theme google page.  
+
 # 25 March 2025
 
 Started playing with FirefoxCSS. Change the transparency of the navbar and side panel.  
