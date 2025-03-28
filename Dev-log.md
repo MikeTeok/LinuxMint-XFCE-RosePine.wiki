@@ -1,3 +1,9 @@
+# 28 March 2025
+
+Done more FirefoxCss for Google, and youtube.  
+Fix wifi icon script.  
+It's a very tedious job to find html element one by one and adjust the color. Progress is slow.  
+
 # 26 March 2025
 
 Finally manage to get background of content transparent!  
