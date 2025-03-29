@@ -1,3 +1,9 @@
+# 29 March 2025
+
+Another day adding firefoxcss for chatgpt site.  
+Realized google.com firefoxcss cannot apply for mail.google.com or drive.google.com.  
+OMG very long way to go...  
+
 # 28 March 2025
 
 Done more FirefoxCss for Google, and youtube.  
