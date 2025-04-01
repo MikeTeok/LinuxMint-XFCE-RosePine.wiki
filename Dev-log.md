@@ -1,3 +1,8 @@
+# 31 March 2025 - 1 April 2025
+
+Making firefoxcss for reddit site and redesign newtab.  
+The custom image for pinned site is not working well, and after struggling for few hours, I found out I can just use CSS to specify the href link and customize the image there.  
+
 # 29 March 2025
 
 Another day adding firefoxcss for chatgpt site.  
