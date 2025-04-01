@@ -6,8 +6,10 @@ The custom image for pinned site is not working well, and after struggling for f
 Realize the css rule below unexpectedly hide youtube caption.  
 `* {`
         `isolation: isolate;`
-    `}`
+    `}`  
 Forgot why did I do that, so I just remove it.  
+
+Improve wifi menu. Connect known wifi without password, hide password text input for connected wifi, known wifi.
 
 
 # 29 March 2025
