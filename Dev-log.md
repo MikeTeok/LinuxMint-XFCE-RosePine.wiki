@@ -3,6 +3,13 @@
 Making firefoxcss for reddit site and redesign newtab.  
 The custom image for pinned site is not working well, and after struggling for few hours, I found out I can just use CSS to specify the href link and customize the image there.  
 
+Realize the css rule below unexpectedly hide youtube caption.  
+`* {`
+        `isolation: isolate;`
+    `}`
+Forgot why did I do that, so I just remove it.  
+
+
 # 29 March 2025
 
 Another day adding firefoxcss for chatgpt site.  
