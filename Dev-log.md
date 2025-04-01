@@ -9,7 +9,11 @@ Realize the css rule below unexpectedly hide youtube caption.
     `}`  
 Forgot why did I do that, so I just remove it.  
 
-Improve wifi menu. Connect known wifi without password, hide password text input for connected wifi, known wifi.
+Improve wifi menu. Connect known wifi without password, hide password text input for connected wifi, known wifi.  
+
+I realized when you customize firefox toolbar, you can remove titlebar and then the control button will combined with urlbar and navbar.  
+However, it is out of window manager control, previous css rule doesnt really applicable anymore and I can't resize the window by dragging the edge. And it looks uglier too.  
+Doesnt worth it, so I just switched back.  
 
 
 # 29 March 2025
