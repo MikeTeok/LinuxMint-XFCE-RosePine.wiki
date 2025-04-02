@@ -1,4 +1,4 @@
-Path: /usr/lib/python3/dist-packages/blueman/main/Manager.py
+Path: `/usr/lib/python3/dist-packages/blueman/main/Manager.py`
 
 Add the "Make the window transparent" code under do_activate().
 
