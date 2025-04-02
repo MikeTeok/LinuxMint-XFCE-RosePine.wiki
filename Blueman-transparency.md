@@ -1,3 +1,5 @@
+Blueman can't handle transparency by default, we need to edit the source code. 
+
 Path: `/usr/lib/python3/dist-packages/blueman/main/Manager.py`
 
 Add the "Make the window transparent" code under do_activate().
