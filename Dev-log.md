@@ -1,3 +1,30 @@
+# 2 April 2025  
+
+OMFG, blueman always cant achieve transparency, so I got help from chatGPT.  
+For a few round of talking rubbish, I managed to get chatGPT to root cause why blueman can't achieve transparency.  
+The reason is blueman doesnt support transparency in the source code.  
+Luckily blueman is just a python script and I can fix the source code very easily.  
+
+Path: `/usr/lib/python3/dist-packages/blueman/main/Manager.py`  
+
+Add the "Make the window transparent" code under `do_activate()`.  
+
+    # In Manager.py
+    def do_activate(self) -> None:
+        if not self.window:
+            self.window = self.builder.get_widget("manager_window", Gtk.ApplicationWindow)
+            self.window.set_application(self)
+
+            # Make the window transparent
+            screen = self.window.get_screen()
+            visual = screen.get_rgba_visual()
+            if visual and screen.is_composited():
+                self.window.set_visual(visual)
+
+            # Existing code...
+
+And I added some new firefoxcss for reddit and facebook.
+
 # 31 March 2025 - 1 April 2025
 
 Making firefoxcss for reddit site and redesign newtab.  
