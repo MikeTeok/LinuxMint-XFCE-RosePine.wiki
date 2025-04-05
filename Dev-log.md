@@ -1,3 +1,8 @@
+# 5 April 2025  
+
+Today playing with theming discord through BetterDiscord.  
+overall transparency is achieved but have not tune small UI color yet.  
+
 # 2 April 2025  
 
 OMFG, blueman always cant achieve transparency, so I got help from chatGPT.  
