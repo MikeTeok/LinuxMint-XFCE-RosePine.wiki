@@ -4,7 +4,7 @@ Today playing with theming discord through BetterDiscord.
 overall transparency is achieved but have not tune small UI color yet.  
 
 Just realize the line below in gtk.css causes selection box on desktop empty space non-transparent.  
-removed that line, will sacrifice window manager theme list not transparent. 
+removed that line, will sacrifice window manager theme list not transparent.   
 `.view {background-color: transparent;}`  
 
 # 2 April 2025  
