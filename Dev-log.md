@@ -2,6 +2,7 @@
 
 Adding new code to eww powerbar to provide window expand and shrink effect when revealer reveals and hide.  
 Adding separated powerbar_bg and animated the window expand shrinking with bash script.  
+Still having some artifact when spamming hover event but this is the best I got so far  
 ![out](https://github.com/user-attachments/assets/151dcd45-8b06-40f6-bde1-6ea1f55848f7)
 
 
