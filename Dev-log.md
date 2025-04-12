@@ -1,3 +1,10 @@
+# 12 April 2025  
+
+Adding new code to eww powerbar to provide window expand and shrink effect when revealer reveals and hide.  
+Adding separated powerbar_bg and animated the window expand shrinking with bash script.  
+![out](https://github.com/user-attachments/assets/151dcd45-8b06-40f6-bde1-6ea1f55848f7)
+
+
 # 5 April 2025  
 
 Today playing with theming discord through BetterDiscord.  
