@@ -1,3 +1,9 @@
+# 13 April 2025  
+
+Added music player controller to eww music bar.  
+Click the title to open, drag the bar to seek playtime.  
+![music controller](https://github.com/user-attachments/assets/c97f8671-6a06-4722-875d-3d0872e5bcb3)
+
 # 12 April 2025  
 
 Adding new code to eww powerbar to provide window expand and shrink effect when revealer reveals and hide.  
