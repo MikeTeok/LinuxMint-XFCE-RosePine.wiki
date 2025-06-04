@@ -40,7 +40,7 @@ FPS: 24 NTSC
 2. Settings -> Output -> Recording  
 * Type: Custom output(FFmpeg)
 * Container format: mov 
-* Video Bitrate: 36000 Kbps
+* Video Bitrate: 36000 Kbps (https://en.wikipedia.org/wiki/List_of_Avid_DNxHD_resolutions) must match the frame and resolution table
 * Keyframe interval (frames): 24  
 * Video encoder: dnxhd - VC3/DNxHD
 * Audio Encoder: pcm_s16le
